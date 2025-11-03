@@ -1,0 +1,15 @@
+streamlit
+pandas 
+numpy 
+python-dotenv 
+PyPDF2 
+python-docx 
+langchain 
+langchain-community 
+langchain-text-splitters 
+google-generativeai 
+faiss-cpu 
+openpyxl
+google-genai
+langchain-core
+boto3
